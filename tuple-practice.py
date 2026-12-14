@@ -1,0 +1,16 @@
+a = ("red", "blue", "red")
+print(len(a))
+print(a[1])
+print(a.count("red"))
+print(a[0:2])
+print(type(a))
+# mini project
+city_name = ("Lahore", "Islamabad","BWP", "BWN","Karachi")
+print(city_name[0:5:4])
+print(city_name[1:4])
+print("Lahore" in city_name)
+first, *middle, last = city_name
+print(first)
+print(middle)
+print(last)
+print(len(city_name))
